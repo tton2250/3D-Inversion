@@ -1,6 +1,5 @@
 import { Canvas } from '@react-three/fiber'
 import { OrbitControls, Grid, Box } from '@react-three/drei'
-import { Cube } from 'lucide-react'
 import { useAppStore } from '../store/appStore'
 
 export default function Viewport3D() {
@@ -9,7 +8,7 @@ export default function Viewport3D() {
   if (!mesh && !inversionResult) {
     return (
       <div className="h-full flex flex-col items-center justify-center text-slate-400 bg-black">
-        <Cube className="w-16 h-16 mb-4 opacity-50" />
+        <div className="w-16 h-16 mb-4 opacity-50 flex items-center justify-center text-6xl">📦</div>
         <p className="text-lg font-medium">3D Viewport</p>
         <p className="text-sm mt-2">Generate a mesh to visualize</p>
       </div>
